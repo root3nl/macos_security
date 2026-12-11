@@ -42,6 +42,7 @@ references:
   bzk:
     bio:
       - 8.12
+      - 8.12.01
   hhs:
     hicp:
       - 2.L.A
