@@ -48,6 +48,7 @@ platforms:
       benchmarks:
         - name: ios_stig
           severity: medium
+        - name: ios_nlmapgov_plus
     '26.0':
       supervised: true
       benchmarks:

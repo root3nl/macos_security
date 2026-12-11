@@ -49,6 +49,9 @@ platforms:
   iOS:
     '27.0':
       supervised: true
+      benchmarks:
+        - name: ios_nlmapgov_base
+        - name: ios_nlmapgov_plus
     '26.0':
       supervised: true
       benchmarks:

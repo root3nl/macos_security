@@ -68,6 +68,7 @@ platforms:
         - name: cis_lvl2_enterprise
         - name: ios_stig
           severity: low
+        - name: ios_nlmapgov_plus
     '26.0':
       supervised: false
       benchmarks:

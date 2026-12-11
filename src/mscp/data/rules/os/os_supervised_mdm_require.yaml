@@ -45,7 +45,10 @@ references:
       - 8.18.01
 platforms:
   iOS:
-    '27.0': {}
+    '27.0':
+      benchmarks:
+        - name: ios_nlmapgov_base
+        - name: ios_nlmapgov_plus
     '26.0':
       benchmarks:
         - name: ios_stig

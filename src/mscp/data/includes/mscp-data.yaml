@@ -118,6 +118,11 @@ benchmarks:
     description: Nederlandse Maatregelenset Apple Platformen Overheid (NLMAPGOV) Base Settings
   - keyword: nlmapgov_plus
     description: Nederlandse Maatregelenset Apple Platformen Overheid (NLMAPGOV) Plus Settings
+pre_release_benchmarks:
+  ios:
+    27.0:
+      - ios_nlmapgov_base
+      - ios_nlmapgov_plus
 versions:
   platforms:
     macos:

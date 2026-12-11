@@ -29,7 +29,10 @@ platforms:
       fix:
         additional_info: This is implemented by Declarative Device Management (DDM).
   iOS:
-    '27.0': {}
+    '27.0':
+      benchmarks:
+        - name: ios_nlmapgov_base
+        - name: ios_nlmapgov_plus
     '26.0':
       supervised: true
       benchmarks:

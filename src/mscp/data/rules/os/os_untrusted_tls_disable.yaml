@@ -51,6 +51,7 @@ platforms:
       benchmarks:
         - name: cis_lvl2_byod
         - name: cis_lvl2_enterprise
+        - name: ios_nlmapgov_plus
     '26.0':
       supervised: false
       benchmarks:
