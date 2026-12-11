@@ -72,8 +72,8 @@ platforms:
           severity: high
         - name: indigo_high
           severity: high
-        - name: nlmapgov_base
-        - name: nlmapgov_plus
+        - name: ios_nlmapgov_base
+        - name: ios_nlmapgov_plus
     '18.0':
       supervised: false
       benchmarks:

@@ -58,7 +58,7 @@ platforms:
       supervised: false
       benchmarks:
         - name: indigo_high
-        - name: nlmapgov_plus
+        - name: ios_nlmapgov_plus
     '18.0':
       supervised: false
       benchmarks:

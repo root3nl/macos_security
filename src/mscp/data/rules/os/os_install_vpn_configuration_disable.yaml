@@ -80,7 +80,7 @@ platforms:
           severity: low
         - name: indigo_high
           severity: low
-        - name: nlmapgov_plus
+        - name: ios_nlmapgov_plus
     '18.0':
       supervised: true
       benchmarks:

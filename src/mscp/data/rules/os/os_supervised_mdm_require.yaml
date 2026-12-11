@@ -46,8 +46,8 @@ platforms:
       benchmarks:
         - name: ios_stig
           severity: medium
-        - name: nlmapgov_base
-        - name: nlmapgov_plus
+        - name: ios_nlmapgov_base
+        - name: ios_nlmapgov_plus
     '18.0':
       benchmarks:
         - name: ios_stig

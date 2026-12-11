@@ -49,7 +49,7 @@ platforms:
     '26.0':
       supervised: true
       benchmarks:
-        - name: nlmapgov_plus
+        - name: ios_nlmapgov_plus
 ddm_info:
   declarationtype: com.apple.configuration.softwareupdate.settings
   ddm_key: RapidSecurityResponse

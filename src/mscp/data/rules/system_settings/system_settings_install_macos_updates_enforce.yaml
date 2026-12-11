@@ -105,8 +105,8 @@ platforms:
     '26.0':
       supervised: true
       benchmarks:
-        - name: nlmapgov_base
-        - name: nlmapgov_plus
+        - name: ios_nlmapgov_base
+        - name: ios_nlmapgov_plus
 tags:
   - cisv8
 ddm_info:

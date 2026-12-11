@@ -32,8 +32,8 @@ platforms:
     '26.0':
       supervised: true
       benchmarks:
-        - name: nlmapgov_base
-        - name: nlmapgov_plus
+        - name: ios_nlmapgov_base
+        - name: ios_nlmapgov_plus
 tags:
   - 800-53r5_low
   - 800-53r5_moderate
