@@ -34,6 +34,7 @@ references:
   bzk:
     bio:
       - 8.17
+      - 8.17.01
   cis:
     benchmark:
       ios_18:

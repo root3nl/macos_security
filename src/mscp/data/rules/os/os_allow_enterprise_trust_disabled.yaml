@@ -53,6 +53,7 @@ references:
   bzk:
     bio:
       - 8.27
+      - 8.27.01
 platforms:
   iOS:
     '27.0':

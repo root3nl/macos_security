@@ -86,6 +86,7 @@ references:
   bzk:
     bio:
       - 5.17
+      - 5.17.03
 platforms:
   macOS:
     '27.0': {}
