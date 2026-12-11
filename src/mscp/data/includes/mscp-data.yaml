@@ -66,6 +66,8 @@ authors:
   - name: Aron van den Herik
     organization: Root3
     benchmarks:
+      - ios_nlmapgov_base
+      - ios_nlmapgov_plus
       - nlmapgov_base
       - nlmapgov_plus
   - name: Jordy Witteman
@@ -104,6 +106,10 @@ benchmarks:
     description: Bundesamt für Sicherheit in der Informationstechnik (BSI) iOS Native Devices in Government Operations (iNDIGO) Base Settings
   - keyword: indigo_high
     description: Bundesamt für Sicherheit in der Informationstechnik (BSI) iOS Native Devices in Government Operations (iNDIGO) High Settings
+  - keyword: ios_nlmapgov_base
+    description: Nederlandse Maatregelenset Apple Platformen Overheid (NLMAPGOV) iOS/iPadOS Base Settings
+  - keyword: ios_nlmapgov_plus
+    description: Nederlandse Maatregelenset Apple Platformen Overheid (NLMAPGOV) iOS/iPadOS Plus Settings
   - keyword: ios_stig
     description: Defense Information Systems Agency (DISA) Security Technical Implementation Guide (STIG)
   - keyword: ios_stig_byoad
